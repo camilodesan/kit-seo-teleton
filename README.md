@@ -75,30 +75,6 @@ Pídele a Claude lo que necesitas con tus palabras. Si el pedido calza con la de
 | `visibilidad-ia` | Quieres que ChatGPT, Gemini, Perplexity y las respuestas con IA de Google citen bien la nota, con fechas y datos correctos. | "¿Qué le cambio a esta nota para que las IA la citen con los datos correctos?" |
 | `indexacion-y-medicion` | Tu nota no aparece en Google, o quieres saber cómo le fue: Search Console, Bing e IndexNow, sitemaps, GA4 y enlaces con UTM (etiquetas en el enlace que dicen de dónde llegó la visita). | "Publiqué la nota ayer y no aparece en Google, ¿qué hago?" |
 
-## Plugin de diseño: presentaciones, Word y PDF
-
-El repositorio trae un segundo plugin, `diseno-teleton`, con la skill `disenar-pieza`. Convierte un texto, un borrador o un archivo en una presentación de PowerPoint, un documento de Word o un PDF bien diseñado, y lo revisa como imagen antes de entregarlo. Sirve para cualquier tema, de Teletón o no. Estilos: Teletón (rojo y noche de la marca, solo para piezas de Teletón), institucional sobrio, editorial, minimalista, los temas de `theme-factory` o los colores y el logo que traigas.
-
-Se instala desde el mismo catálogo:
-
-```bash
-claude plugin install diseno-teleton@kit-seo-teleton
-```
-
-Pídelo así: "Arma una presentación de 8 láminas con estética Teletón a partir de este texto" o "Deja este Word como minuta para jefaturas, estilo institucional sobrio, y pásalo a PDF".
-
-Para sacarle más partido, instala también las skills de diseño y documentos de Anthropic (PowerPoint, Word, PDF, Excel, afiches, temas de color). Vienen de su repositorio oficial, no de este kit:
-
-```bash
-claude plugin marketplace add anthropics/skills
-claude plugin install document-skills@anthropic-agent-skills
-claude plugin install example-skills@anthropic-agent-skills
-```
-
-Qué trae cada una y cómo se combinan: [plugins/diseno-teleton/skills/disenar-pieza/skills-complementarias.md](plugins/diseno-teleton/skills/disenar-pieza/skills-complementarias.md).
-
-El kit no trae logos ni la fuente de marca: si la pieza lleva logo, Claude te pedirá el archivo oficial. Para crear los archivos, Claude puede pedirte permiso para instalar las librerías de Python `python-pptx` y `python-docx`, y usa LibreOffice o Chrome para revisar y convertir a PDF (comprobar en tu equipo).
-
 ## Reglas de oro
 
 Todas las skills las cumplen. Te pedimos que tú también:

@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "kit-seo-teleton",
-  "description": "Kit del equipo de Comunicaciones de Teletón Chile para Claude Code: SEO para notas de teleton.cl y diseño de presentaciones, documentos Word y PDF.",
+  "description": "Kit de SEO del equipo de Comunicaciones de Teletón Chile para Claude Code: skills para optimizar notas de teleton.cl, investigar búsquedas, eventos de cada año, coberturas en vivo, visibilidad en IA, indexación y medición.",
   "owner": {
     "name": "Kit SEO Teletón"
   },
@@ -19,20 +19,6 @@
         "periodismo",
         "search-console",
         "ga4",
-        "teleton"
-      ]
-    },
-    {
-      "name": "diseno-teleton",
-      "description": "Diseño de presentaciones (PowerPoint), documentos Word y PDF en español, para cualquier tema: estilo Teletón, institucional sobrio, editorial, minimalista, temas de theme-factory o la marca que traigas. Incluye revisión visual y cómo sumar las skills de diseño de Anthropic.",
-      "source": "./plugins/diseno-teleton",
-      "category": "productivity",
-      "keywords": [
-        "diseno",
-        "pptx",
-        "docx",
-        "pdf",
-        "presentaciones",
         "teleton"
       ]
     }
