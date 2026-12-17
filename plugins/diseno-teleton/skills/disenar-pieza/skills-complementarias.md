@@ -39,6 +39,24 @@ Después reinicia Claude Code. Si una persona prefiere que Claude lo haga, puede
 
 El paquete también trae otras skills que no son de diseño (por ejemplo, para crear skills o probar aplicaciones web). No molestan: solo se usan si se piden.
 
+## Skills de diseño de otros autores (opcionales)
+
+Dos skills de código abierto que suman criterio de diseño, sobre todo para páginas web, y que también ayudan con paletas, tipografías y láminas. Se instalan desde el repositorio de sus autores, con licencia MIT:
+
+| Skill | Autor y repositorio | Para qué |
+|---|---|---|
+| `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Base de estilos, paletas, pares de fuentes y pautas de UX. Trae además skills de láminas, banners, marca y sistemas de diseño |
+| `design-taste-frontend` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Páginas web y landings que no se ven como plantilla |
+
+```bash
+claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill
+claude plugin install ui-ux-pro-max@ui-ux-pro-max-skill
+claude plugin marketplace add Leonxlnx/taste-skill
+claude plugin install taste-skill@taste-skill
+```
+
+Son de terceros: el kit no las revisó en detalle ni controla sus cambios. Al instalarlas, aceptas el código que sus autores publiquen. Si una pieza es de Teletón, sus estilos y reglas mandan menos que [estilos.md](estilos.md) y las reglas de `disenar-pieza`.
+
 ## Cuidado con `brand-guidelines`
 
 El paquete de ejemplo trae una skill llamada `brand-guidelines` con la marca de Anthropic (sus colores y fuentes). No la uses para piezas de Teletón ni de otras organizaciones: para eso están los estilos de [estilos.md](estilos.md) o la marca que traiga la persona.
