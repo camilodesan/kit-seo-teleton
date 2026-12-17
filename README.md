@@ -75,6 +75,20 @@ Pídele a Claude lo que necesitas con tus palabras. Si el pedido calza con la de
 | `visibilidad-ia` | Quieres que ChatGPT, Gemini, Perplexity y las respuestas con IA de Google citen bien la nota, con fechas y datos correctos. | "¿Qué le cambio a esta nota para que las IA la citen con los datos correctos?" |
 | `indexacion-y-medicion` | Tu nota no aparece en Google, o quieres saber cómo le fue: Search Console, Bing e IndexNow, sitemaps, GA4 y enlaces con UTM (etiquetas en el enlace que dicen de dónde llegó la visita). | "Publiqué la nota ayer y no aparece en Google, ¿qué hago?" |
 
+## Plugin de diseño: presentaciones, Word y PDF
+
+El repositorio trae un segundo plugin, `diseno-teleton`, con la skill `disenar-pieza`. Convierte un texto, un borrador o un archivo en una presentación de PowerPoint, un documento de Word o un PDF bien diseñado, y lo revisa como imagen antes de entregarlo. Tiene cuatro estilos: Teletón (rojo y noche de la marca), institucional sobrio, editorial y minimalista.
+
+Se instala desde el mismo catálogo:
+
+```bash
+claude plugin install diseno-teleton@kit-seo-teleton
+```
+
+Pídelo así: "Arma una presentación de 8 láminas con estética Teletón a partir de este texto" o "Deja este Word como minuta para jefaturas, estilo institucional sobrio, y pásalo a PDF".
+
+El kit no trae logos ni la fuente de marca: si la pieza lleva logo, Claude te pedirá el archivo oficial. Para crear los archivos, Claude puede pedirte permiso para instalar las librerías de Python `python-pptx` y `python-docx`, y usa LibreOffice o Chrome para revisar y convertir a PDF (comprobar en tu equipo).
+
 ## Reglas de oro
 
 Todas las skills las cumplen. Te pedimos que tú también:
