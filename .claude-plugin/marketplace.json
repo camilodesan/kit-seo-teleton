@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kit-seo-teleton",
+  "description": "Kit de SEO del equipo de Comunicaciones de Teletón Chile para Claude Code: skills para optimizar notas de teleton.cl, investigar búsquedas, eventos de cada año, coberturas en vivo, visibilidad en IA, indexación y medición.",
+  "owner": {
+    "name": "Kit SEO Teletón"
+  },
+  "plugins": [
+    {
+      "name": "seo-teleton",
+      "description": "Skills en español para posicionar notas y páginas de Teletón en Google y en respuestas de IA: nota SEO lista para WordPress, revisión con cuatro miradas, investigación de búsquedas, eventos recurrentes (Gira, entradas, programa), coberturas en vivo, visibilidad en IA, indexación y medición.",
+      "source": "./plugins/seo-teleton",
+      "category": "productivity",
+      "keywords": ["seo", "geo", "wordpress", "yoast", "periodismo", "search-console", "ga4", "teleton"]
+    }
+  ]
+}

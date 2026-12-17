@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Secretos y datos locales (nunca subir)
+.env
+.env.*
+*.local.json
+settings.local.json
+*.pem
+*.key
+CLAUDE.local.md
+/.claude/
+/.mcp.json
+.idea/
+.vscode/
+
+# Archivo de la clave de IndexNow que se publica en el sitio ([CLAVE].txt), listas de direcciones y llms.txt generados
+/*.txt
+herramientas/indexnow/*.txt
+
+# Salidas locales de las herramientas (pueden traer cifras internas o detalles técnicos del sitio)
+salidas/
+reportes/
+*.log
+GEO-*.md
+GEO-*.pdf
+GEO-*.html
+notas-seo/
+DATOS.md
+*.csv
+*.xlsx
+*.har

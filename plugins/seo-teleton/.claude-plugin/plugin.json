@@ -1,0 +1,9 @@
+{
+  "name": "seo-teleton",
+  "description": "Skills en español para posicionar notas y páginas de Teletón en Google y en respuestas de IA.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kit SEO Teletón"
+  },
+  "keywords": ["seo", "geo", "wordpress", "yoast", "periodismo", "search-console", "ga4", "teleton"]
+}
