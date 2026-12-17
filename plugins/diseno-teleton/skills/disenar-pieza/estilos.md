@@ -1,4 +1,6 @@
-# Los cuatro estilos
+# Los estilos
+
+El estilo Teletón es solo para piezas de Teletón. Los otros tres sirven para cualquier tema: si la pieza no es de Teletón, cambia el acento rojo `#F5313E` por el color que prefiera la persona o el de su marca (de contraste suficiente, ver al final).
 
 Cada estilo trae paleta, fuentes (con alternativa si la principal no está instalada), cómo se arman las láminas o páginas y qué evitar. Usa solo los colores de la paleta elegida.
 

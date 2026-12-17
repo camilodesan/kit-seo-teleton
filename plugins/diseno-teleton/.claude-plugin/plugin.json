@@ -1,9 +1,16 @@
 {
   "name": "diseno-teleton",
-  "description": "Skill en español para diseñar presentaciones (PowerPoint), documentos Word y PDF con buen diseño, con la estética de Teletón como una de las opciones.",
-  "version": "1.0.0",
+  "description": "Skill en español para diseñar presentaciones (PowerPoint), documentos Word y PDF sobre cualquier tema, con la estética de Teletón como una de las opciones.",
+  "version": "1.1.0",
   "author": {
     "name": "Kit SEO Teletón"
   },
-  "keywords": ["diseno", "pptx", "docx", "pdf", "presentaciones", "teleton"]
+  "keywords": [
+    "diseno",
+    "pptx",
+    "docx",
+    "pdf",
+    "presentaciones",
+    "teleton"
+  ]
 }

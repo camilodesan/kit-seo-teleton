@@ -24,7 +24,7 @@
     },
     {
       "name": "diseno-teleton",
-      "description": "Diseño de presentaciones (PowerPoint), documentos Word y PDF en español, con cuatro estilos: Teletón, institucional sobrio, editorial y minimalista. Incluye revisión visual antes de entregar.",
+      "description": "Diseño de presentaciones (PowerPoint), documentos Word y PDF en español, para cualquier tema: estilo Teletón, institucional sobrio, editorial, minimalista, temas de theme-factory o la marca que traigas. Incluye revisión visual y cómo sumar las skills de diseño de Anthropic.",
       "source": "./plugins/diseno-teleton",
       "category": "productivity",
       "keywords": [
