@@ -154,4 +154,4 @@ Para que un cambio entre al kit:
 
 ## Créditos
 
-Hecho por el equipo digital de Comunicaciones de Teletón, con ayuda de Claude.
+Hecho por Camilo Bustos, con ayuda de Claude.
